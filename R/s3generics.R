@@ -18,7 +18,6 @@ as_rvar <- function(x, ...) {
   UseMethod("as_rvar")
 }
 
-
 #' Convert to coda::mcmc or mcmc.list format
 #'
 #' Generic function to convert Markov Chain Monte Carlo (MCMC) output to [`coda::mcmc`] or [`coda::mcmc.list`] format.
@@ -38,7 +37,7 @@ as_mcmc <- function(x, ...) {
 }
 
 #' Convert to posterior::draws format
-#'
+#'this is the new one
 #' Generic function to convert an object to a [`posterior::draws`] representation
 #' (e.g., `draws_array`, `draws_matrix`, or other formats).
 #'
